@@ -1,1 +1,1 @@
-See pages 
+See pages in the right-hand sidebar ➡️ 
