@@ -1,5 +1,3 @@
-# Kotlin Web Frameworks
-
 | Name      | GitHub Stars | Compose Type        | Components              | Remarks                                  |
 | --------- | ------------ | ------------------- | ----------------------- | ---------------------------------------- |
 | [Kobweb]  |         1511 | HTML                | [Bootstrap] [Shadcn]    |                                          |
